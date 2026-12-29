@@ -16,6 +16,8 @@ EPG_URL = "https://raw.githubusercontent.com/Rusl15/RS-TV/main/epg.xml"
 
 def norm(value: str) -> str:
     value = unicodedata.normalize("NFKC", value).casefold().replace("ё", "е")
+    # Ignore common broadcast-quality suffixes when matching channel names.
+    value = re.sub(r"\b(?:hd|fhd|uhd|4k|sd|hevc|hdr)\b", " ", value)
     return " ".join(re.sub(r"[^\w]+", " ", value, flags=re.UNICODE).split())
 
 def xml_escape(value: str) -> str:
