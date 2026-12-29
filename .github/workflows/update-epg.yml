@@ -1,0 +1,86 @@
+name: Update RS-TV EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 2 * * *"
+  push:
+    paths:
+      - "scripts/generate_epg_channels.py"
+      - ".github/workflows/update-epg.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rs-tv-epg
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout RS-TV
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Checkout EPG engine and source database
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          ref: master
+          path: epg-engine
+
+      - name: Generate safe channel mappings
+        run: python scripts/generate_epg_channels.py
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: epg-engine/package-lock.json
+
+      - name: Install EPG engine dependencies
+        working-directory: epg-engine
+        run: npm ci --ignore-scripts
+
+      - name: Download two days of programme data
+        working-directory: epg-engine
+        env:
+          NODE_OPTIONS: --max-old-space-size=5000
+        run: npm run grab --- --channels=../epg-channels.xml --output=../epg.xml --days=2 --maxConnections=1
+
+      - name: Validate generated XMLTV
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          path = Path("epg.xml")
+          if not path.exists() or path.stat().st_size < 1000:
+              raise SystemExit("EPG output is missing or unexpectedly small.")
+          root = ET.parse(path).getroot()
+          channels = root.findall("channel")
+          programmes = root.findall("programme")
+          if not channels or not programmes:
+              raise SystemExit("EPG output contains no channels or no programmes.")
+          print(f"Validated XMLTV: {len(channels)} channels, {len(programmes)} programmes, {path.stat().st_size} bytes")
+          PY
+
+      - name: Commit updated playlist and EPG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add RS-TV.m3u epg-channels.xml epg.xml
+          if git diff --cached --quiet; then
+            echo "No EPG changes to commit."
+            exit 0
+          fi
+          git commit -m "Update RS-TV EPG"
+          git push
