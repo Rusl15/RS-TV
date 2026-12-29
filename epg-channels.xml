@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="epg.iptvx.one" site_id="2na2" lang="ru" xmltv_id="2x2.ru@SD">2x2</channel>
+  <channel site="epg.iptvx.one" site_id="360-news" lang="ru" xmltv_id="360News.ru@SD">360° Новости</channel>
+  <channel site="epg.iptvx.one" site_id="5kanal-ru" lang="ru" xmltv_id="Channel5.ru@SD">Пятый канал</channel>
+  <channel site="epg.iptvx.one" site_id="8kanal-ru" lang="ru" xmltv_id="Channel8.ru@SD">8 канал</channel>
+  <channel site="epg.iptvx.one" site_id="akwatv" lang="ru" xmltv_id="akwatv">Аква ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="anekdottv" lang="ru" xmltv_id="AnekdotTV.ru@SD">Анекдот ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="animetv" lang="ru" xmltv_id="RS-TV-animetv@epg">Anime TV</channel>
+  <channel site="epg.iptvx.one" site_id="avto24" lang="ru" xmltv_id="Avto24.ru@SD">Авто24</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-action" lang="ru" xmltv_id="BCU Action HD">BCU Action HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-catastrophe" lang="ru" xmltv_id="BCU Catastrophe HD">BCU Catastrophe HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-comedy" lang="ru" xmltv_id="BCU Comedy HD">BCU Comedy HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-cosmo-hdr" lang="ru" xmltv_id="BCU Cosmo HDR">BCU Cosmo HDR</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-criminal" lang="ru" xmltv_id="BCU Criminal HD">BCU Criminal HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-fantastic" lang="ru" xmltv_id="BCU Fantastic HD">BCU Fantastic HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-filmystic" lang="ru" xmltv_id="BCU FilMystic HD">BCU FilMystic HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-history" lang="ru" xmltv_id="BCU History HD">BCU History HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-kinorating" lang="ru" xmltv_id="BCU Kinorating HD">BCU Kinorating HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-marvel" lang="ru" xmltv_id="BCU Marvel HD">BCU Marvel HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-premiere" lang="ru" xmltv_id="BCU Premiere HD">BCU Premiere HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-reality" lang="ru" xmltv_id="BCU Reality HD">BCU Reality HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-romantic" lang="ru" xmltv_id="BCU Romantic HD">BCU Romantic HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-stars" lang="ru" xmltv_id="BCU Stars HD">BCU Stars HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-survival" lang="ru" xmltv_id="BCU Survival HD">BCU Survival HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-svaty" lang="ru" xmltv_id="BCU Сваты HD">BCU Сваты HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-trumotion" lang="ru" xmltv_id="BCU TruMotion HD">BCU TruMotion HD</channel>
+  <channel site="epg.iptvx.one" site_id="bcu-vhs" lang="ru" xmltv_id="BCU VHS HD">BCU VHS HD</channel>
+  <channel site="epg.iptvx.one" site_id="blokbaster" lang="ru" xmltv_id="Blokbaster.ru@SD">Блокбастер</channel>
+  <channel site="epg.iptvx.one" site_id="blokbaster-hd" lang="ru" xmltv_id="Блокбастер HD">Блокбастер HD</channel>
+  <channel site="epg.iptvx.one" site_id="bobior" lang="ru" xmltv_id="Bober.ru@SD">Бобер</channel>
+  <channel site="epg.iptvx.one" site_id="bollywood-hd" lang="ru" xmltv_id="Bollywood.ru@SD">Bollywood</channel>
+  <channel site="epg.iptvx.one" site_id="bolshaya-azia" lang="ru" xmltv_id="BigAsia.ru@SD">Большая Азия</channel>
+  <channel site="epg.iptvx.one" site_id="box-anime" lang="ru" xmltv_id="BOX Anime HD">BOX Anime HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-apocalipse" lang="ru" xmltv_id="BOX Apocalypse HD">BOX Apocalypse HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-cyber" lang="ru" xmltv_id="BOX Cyber HD">BOX Cyber HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-fantasy" lang="ru" xmltv_id="BOX Fantasy HD">BOX Fantasy HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-franchise" lang="ru" xmltv_id="BOX Franchise HD">BOX Franchise HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-gangster" lang="ru" xmltv_id="BOX Gangster HD">BOX Gangster HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-ghost" lang="ru" xmltv_id="BOX Ghost HD">BOX Ghost HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-hybrid" lang="ru" xmltv_id="BOX Hybrid HD">BOX Hybrid HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-memory" lang="ru" xmltv_id="BOX Memory HD">BOX Memory HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-myday" lang="ru" xmltv_id="BOX Mayday HD">BOX Mayday HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-oscar" lang="ru" xmltv_id="BOX Oscar HD">BOX Oscar HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-serial" lang="ru" xmltv_id="BOX Serial HD">BOX Serial HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-spy" lang="ru" xmltv_id="BOX Spy HD">BOX Spy HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-western" lang="ru" xmltv_id="BOX Western HD">BOX Western HD</channel>
+  <channel site="epg.iptvx.one" site_id="box-zombie" lang="ru" xmltv_id="BOX Zombie HD">BOX Zombie HD</channel>
+  <channel site="epg.iptvx.one" site_id="che" lang="ru" xmltv_id="RS-TV-che@epg">Че</channel>
+  <channel site="epg.iptvx.one" site_id="clubbing-tv" lang="ru" xmltv_id="ClubbingTV.us@Germany">Clubbing TV</channel>
+  <channel site="epg.iptvx.one" site_id="detectivejam" lang="ru" xmltv_id="DetectiveJam">DetectiveJam</channel>
+  <channel site="epg.iptvx.one" site_id="dikaya-oxota-hd" lang="ru" xmltv_id="Dikayaokhota.ru@SD">Дикая охота HD</channel>
+  <channel site="epg.iptvx.one" site_id="doktor" lang="ru" xmltv_id="Doctor.ru@SD">Доктор</channel>
+  <channel site="epg.iptvx.one" site_id="domashnie-zhivotnye" lang="ru" xmltv_id="DomashnieZhivotnye.ru@SD">Домашние животные</channel>
+  <channel site="epg.iptvx.one" site_id="domashny" lang="ru" xmltv_id="Domashniy.ru@SD">Домашний</channel>
+  <channel site="epg.iptvx.one" site_id="domkino" lang="ru" xmltv_id="Domkino.ru@SD">Дом кино</channel>
+  <channel site="epg.iptvx.one" site_id="dushevnoe-hd" lang="ru" xmltv_id="Душевное HD">Душевное HD</channel>
+  <channel site="epg.iptvx.one" site_id="eda" lang="ru" xmltv_id="Eda.ru@SD">Еда</channel>
+  <channel site="epg.iptvx.one" site_id="epic" lang="ru" xmltv_id="RS-TV-epic@epg">Epic</channel>
+  <channel site="epg.iptvx.one" site_id="evrokino" lang="ru" xmltv_id="Evrokino.ru@SD">Еврокино</channel>
+  <channel site="epg.iptvx.one" site_id="fanhd" lang="ru" xmltv_id="FAN HD">FAN HD</channel>
+  <channel site="epg.iptvx.one" site_id="fastfunbox-hd" lang="ru" xmltv_id="RS-TV-fastfunbox-hd@epg">Fast&amp;FunBox HD</channel>
+  <channel site="epg.iptvx.one" site_id="feniks-plus-kino" lang="ru" xmltv_id="Феникс+ Кино">Феникс+ Кино</channel>
+  <channel site="epg.iptvx.one" site_id="fightbox-hd" lang="ru" xmltv_id="RS-TV-fightbox-hd@epg">FightBox HD</channel>
+  <channel site="epg.iptvx.one" site_id="flixsnip" lang="ru" xmltv_id="FlixSnip.ru@SD">FlixSnip</channel>
+  <channel site="epg.iptvx.one" site_id="fox" lang="ru" xmltv_id="FX.us@East">FX</channel>
+  <channel site="epg.iptvx.one" site_id="foxlife" lang="ru" xmltv_id="FXLife.ee@SD">FX Life</channel>
+  <channel site="epg.iptvx.one" site_id="hollywood-hd" lang="ru" xmltv_id="Hollywood HD">Hollywood HD</channel>
+  <channel site="epg.iptvx.one" site_id="illuzion-plus" lang="ru" xmltv_id="Иллюзион+">Иллюзион +</channel>
+  <channel site="epg.iptvx.one" site_id="indiyskoe-kino" lang="ru" xmltv_id="IndiyskoyeKino.ru@SD">Индийское кино</channel>
+  <channel site="epg.iptvx.one" site_id="istoria" lang="ru" xmltv_id="Istoriya.ru@SD">История</channel>
+  <channel site="epg.iptvx.one" site_id="jimjam" lang="ru" xmltv_id="JimJam.ro@SD">JimJam</channel>
+  <channel site="epg.iptvx.one" site_id="karusel" lang="ru" xmltv_id="Carousel.ru@SD">Карусель</channel>
+  <channel site="epg.iptvx.one" site_id="khit-hd" lang="ru" xmltv_id="Хит HD">Хит HD</channel>
+  <channel site="epg.iptvx.one" site_id="kidzone" lang="ru" xmltv_id="KidZoneMax.ee@SD">Kidzone Max</channel>
+  <channel site="epg.iptvx.one" site_id="kineko" lang="ru" xmltv_id="Kineko.ru@SD">Кинеко</channel>
+  <channel site="epg.iptvx.one" site_id="kino-i-zhizn" lang="ru" xmltv_id="RS-TV-kino-i-zhizn@epg">Кино и Жизнь</channel>
+  <channel site="epg.iptvx.one" site_id="kino18plus-tviksel" lang="ru" xmltv_id="Kino18Plus.ru@SD">Кино 18+</channel>
+  <channel site="epg.iptvx.one" site_id="kinokomedia" lang="ru" xmltv_id="Kinokomedija.ru@SD">Кинокомедия</channel>
+  <channel site="epg.iptvx.one" site_id="kinoliving" lang="ru" xmltv_id="Kinoliving.ua@SD">KinoLiving</channel>
+  <channel site="epg.iptvx.one" site_id="kinomiks" lang="ru" xmltv_id="Kinomix.ru@SD">Киномикс</channel>
+  <channel site="epg.iptvx.one" site_id="kinopremiera-hd" lang="ru" xmltv_id="Kinopremyera.ru@SD">Кинопремьера</channel>
+  <channel site="epg.iptvx.one" site_id="kinosat" lang="ru" xmltv_id="KinoSat.ru@SD">Киносат</channel>
+  <channel site="epg.iptvx.one" site_id="kinosemiya" lang="ru" xmltv_id="Kinosemja.ru@SD">Киносемья</channel>
+  <channel site="epg.iptvx.one" site_id="kinoseria" lang="ru" xmltv_id="Kinoseriya.ru@SD">Киносерия</channel>
+  <channel site="epg.iptvx.one" site_id="kinosezon" lang="ru" xmltv_id="KinoSezon.ru@SD">КиноСезон</channel>
+  <channel site="epg.iptvx.one" site_id="kinosvidanie" lang="ru" xmltv_id="Kinosvidanie.ru@SD">Киносвидание</channel>
+  <channel site="epg.iptvx.one" site_id="kinouzhas" lang="ru" xmltv_id="Kinouzhas.ru@SD">Киноужас</channel>
+  <channel site="epg.iptvx.one" site_id="kinoxit" lang="ru" xmltv_id="KinoHit.ru@SD">Кинохит</channel>
+  <channel site="epg.iptvx.one" site_id="klassika-kino" lang="ru" xmltv_id="MovieClassic.ru@SD">Классика Кино</channel>
+  <channel site="epg.iptvx.one" site_id="komedijnoe-hd" lang="ru" xmltv_id="Комедийное HD">Комедийное HD</channel>
+  <channel site="epg.iptvx.one" site_id="kongresstv" lang="ru" xmltv_id="kongresstv">Конгресс ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="krasnaya-linia" lang="ru" xmltv_id="RedLine.ru@SD">Красная линия</channel>
+  <channel site="epg.iptvx.one" site_id="krym24" lang="ru" xmltv_id="Crimea24.ru@SD">Крым 24</channel>
+  <channel site="epg.iptvx.one" site_id="lavstori-hd" lang="ru" xmltv_id="Лавстори HD">Лавстори HD</channel>
+  <channel site="epg.iptvx.one" site_id="lrt-lituanica" lang="ru" xmltv_id="LRTLituanica.lt@SD">LRT Lituanica</channel>
+  <channel site="epg.iptvx.one" site_id="luxury" lang="ru" xmltv_id="Luxury.ru@SD">Luxury</channel>
+  <channel site="epg.iptvx.one" site_id="malysh" lang="ru" xmltv_id="SuperGeroi.ru@SD">Супергерои</channel>
+  <channel site="epg.iptvx.one" site_id="match-arena" lang="ru" xmltv_id="MatchArena.ru@SD">Матч! Арена</channel>
+  <channel site="epg.iptvx.one" site_id="match-boets" lang="ru" xmltv_id="MatchBoets.ru@SD">Матч! Боец</channel>
+  <channel site="epg.iptvx.one" site_id="match-igra" lang="ru" xmltv_id="MatchIgra.ru@SD">Матч! Игра</channel>
+  <channel site="epg.iptvx.one" site_id="match-nash-sport" lang="ru" xmltv_id="MatchStrana.ru@SD">Матч! Страна</channel>
+  <channel site="epg.iptvx.one" site_id="match-planeta" lang="ru" xmltv_id="MatchPlaneta.ru@SD">Матч! Планета</channel>
+  <channel site="epg.iptvx.one" site_id="match-premier" lang="ru" xmltv_id="MatchPremier.ru@SD">Матч! Премьер</channel>
+  <channel site="epg.iptvx.one" site_id="match-tv" lang="ru" xmltv_id="Match.ru@SD">Матч!</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-007" lang="ru" xmltv_id="MM 007 HD">MM 007 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-agata" lang="ru" xmltv_id="MM Агата Кристи HD">MM Агата Кристи HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-boevik" lang="ru" xmltv_id="MM Боевик HD">MM Боевик HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-boevik_classic" lang="ru" xmltv_id="MM Боевик Classic HD">MM Боевик Classic HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-celebrity" lang="ru" xmltv_id="MM Celebrity HD">MM Celebrity HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-classic" lang="ru" xmltv_id="MM Classic HD">MM Classic HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-comedy" lang="ru" xmltv_id="MM Комедия HD">MM Комедия HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-comedy_classic" lang="ru" xmltv_id="MM Комедия Classic HD">MM Комедия Classic HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-drama" lang="ru" xmltv_id="MM Драма HD">MM Драма HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-family1" lang="ru" xmltv_id="MM Семейный 1 HD">MM Семейный 1 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-fantastika" lang="ru" xmltv_id="MM Фантастика HD">MM Фантастика HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-fobija" lang="ru" xmltv_id="MM Фобия HD">MM Фобия HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-grindhouse" lang="ru" xmltv_id="MM Грайндхаус HD">MM Грайндхаус HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-katastrofa" lang="ru" xmltv_id="MM Катастрофа HD">MM Катастрофа HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-kiberpunk" lang="ru" xmltv_id="MM Киберпанк HD">MM Киберпанк HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-kinofestival" lang="ru" xmltv_id="MM Кинофестиваль HD">MM Кинофестиваль HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-kriminal" lang="ru" xmltv_id="MM Криминал HD">MM Криминал HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-krutie-90-e" lang="ru" xmltv_id="MM Крутые 90-е HD">MM Крутые 90-е HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-kungfu" lang="ru" xmltv_id="MM Кунг-Фу HD">MM Кунг-Фу HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-love" lang="ru" xmltv_id="MM Love HD">MM Love HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-mifologija" lang="ru" xmltv_id="MM Мифология HD">MM Мифология HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ms-crime" lang="ru" xmltv_id="MS CRIME HD">MS Crime HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ms-prisons" lang="ru" xmltv_id="MS PRISONS HD">MS Prisons HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ms-young-blood" lang="ru" xmltv_id="MS YOUNG BLOOD HD">MS Young Blood HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-newfilm1" lang="ru" xmltv_id="MM NewFilm 1 HD">MM NewFilm 1 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-newfilm2" lang="ru" xmltv_id="MM NewFilm 2 HD">MM NewFilm 2 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-newfilm3" lang="ru" xmltv_id="MM NewFilm 3 HD">MM NewFilm 3 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-newfilmru" lang="ru" xmltv_id="MM NewFilm RU HD">MM NewFilm RU HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-nuar" lang="ru" xmltv_id="MM Нуар HD">MM Нуар HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-oldschool" lang="ru" xmltv_id="MM OldSchool HD">MM OldSchool HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-pogrujenie" lang="ru" xmltv_id="MM Погружение HD">MM Погружение HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-police" lang="ru" xmltv_id="MM Полицейский с Рублёвки HD">MM Полицейский С Рублёвки HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-prikluchenija" lang="ru" xmltv_id="MM Приключения HD">MM Приключения HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-sinematograf" lang="ru" xmltv_id="MM Синематограф HD">MM Синематограф HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-sitkom" lang="ru" xmltv_id="MM Ситком HD">MM Ситком HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-sitkom20" lang="ru" xmltv_id="MM Ситком 2.0 HD">MM Ситком 2.0 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-skorost" lang="ru" xmltv_id="MM Скорость HD">MM Скорость HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-sport" lang="ru" xmltv_id="MM Спорт HD">MM Спорт HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-st-king" lang="ru" xmltv_id="MM Стивен Кинг HD">MM Стивен Кинг HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-supergeroi" lang="ru" xmltv_id="MM Супергерои HD">MM Супергерои HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-svati" lang="ru" xmltv_id="MM Сваты HD">MM Сваты HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-translation" lang="ru" xmltv_id="MM Translation HD">MM Translation HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-triller" lang="ru" xmltv_id="MM Триллер HD">MM Триллер HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ufo" lang="ru" xmltv_id="MM UFO HD">MM UFO HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ujasi" lang="ru" xmltv_id="MM Ужасы HD">MM Ужасы HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ujasi-classic" lang="ru" xmltv_id="MM Ужасы Classic HD">MM Ужасы Classic HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ujastik" lang="ru" xmltv_id="MM Ужастик HD">MM Ужастик HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-1941-1945" lang="ru" xmltv_id="MM USSR 1941-1945 HD">MM USSR 1941-1945 HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-detektiv" lang="ru" xmltv_id="MM USSR Детектив HD">MM USSR Детектив HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-fantastika" lang="ru" xmltv_id="MM USSR Драма HD">MM USSR Драма HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-komedija" lang="ru" xmltv_id="MM USSR Комедия HD">MM USSR Комедия HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-prikluchenija" lang="ru" xmltv_id="MM USSR Приключения HD">MM USSR Приключения HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-ussr-skazki" lang="ru" xmltv_id="MM USSR Сказки HD">MM USSR Сказки HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-voronini" lang="ru" xmltv_id="MM Воронины HD">MM Воронины HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-western" lang="ru" xmltv_id="MM Вестерн HD">MM Вестерн HD</channel>
+  <channel site="epg.iptvx.one" site_id="minimax-zatmenie" lang="ru" xmltv_id="MM Затмение HD">MM Затмение HD</channel>
+  <channel site="epg.iptvx.one" site_id="ministerstvo-idey" lang="ru" xmltv_id="Ministerstvoidey.ru@SD">Министерство идей</channel>
+  <channel site="epg.iptvx.one" site_id="mir" lang="ru" xmltv_id="MirNovosibirsk.ru@SD">Мир</channel>
+  <channel site="epg.iptvx.one" site_id="mosfilm" lang="ru" xmltv_id="Мосфильм. Золотая коллекция">Мосфильм. Золотая коллекция</channel>
+  <channel site="epg.iptvx.one" site_id="moskva-24" lang="ru" xmltv_id="RS-TV-moskva-24@epg">Москва-24</channel>
+  <channel site="epg.iptvx.one" site_id="moya-planeta" lang="ru" xmltv_id="MoyaPlaneta.ru@SD">Моя Планета</channel>
+  <channel site="epg.iptvx.one" site_id="mtv-hits" lang="ru" xmltv_id="MTVHits.uk@SD">MTV Hits</channel>
+  <channel site="epg.iptvx.one" site_id="mult" lang="ru" xmltv_id="Mult.ru@SD">Мульт</channel>
+  <channel site="epg.iptvx.one" site_id="multimania" lang="ru" xmltv_id="Multilandia.ru@SD">Мультиландия</channel>
+  <channel site="epg.iptvx.one" site_id="muzhskoy" lang="ru" xmltv_id="Muzhskoy.ru@SD">Мужской</channel>
+  <channel site="epg.iptvx.one" site_id="muztv" lang="ru" xmltv_id="MuzTV.ru@SD">Муз-ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="nash-kinopokaz-hd" lang="ru" xmltv_id="Наш Кинопоказ HD">Наш Кинопоказ HD</channel>
+  <channel site="epg.iptvx.one" site_id="nashe-lubimoe-hd" lang="ru" xmltv_id="Любимое HD">Любимое HD</channel>
+  <channel site="epg.iptvx.one" site_id="nashe-muzhskoe-hd" lang="ru" xmltv_id="Наше Мужское HD">Наше Мужское HD</channel>
+  <channel site="epg.iptvx.one" site_id="nashe-novoe-kino" lang="ru" xmltv_id="NasheNovoeKino.ru@SD">Наше новое кино</channel>
+  <channel site="epg.iptvx.one" site_id="nashehd" lang="ru" xmltv_id="Наше HD">Наше HD</channel>
+  <channel site="epg.iptvx.one" site_id="neizvestnaya-planeta" lang="ru" xmltv_id="Neizvestnayaplaneta.ru@SD">Неизвестная Планета</channel>
+  <channel site="epg.iptvx.one" site_id="nostalgia" lang="ru" xmltv_id="Nostalgia.ru@SD">Ностальгия</channel>
+  <channel site="epg.iptvx.one" site_id="nst" lang="ru" xmltv_id="NST.ru@SD">НСТ</channel>
+  <channel site="epg.iptvx.one" site_id="ntv" lang="ru" xmltv_id="NTV.ru@SD">НТВ</channel>
+  <channel site="epg.iptvx.one" site_id="ont-by" lang="ru" xmltv_id="ONT.by@SD">ОНТ</channel>
+  <channel site="epg.iptvx.one" site_id="ostrosiuzhetnoe-hd" lang="ru" xmltv_id="Остросюжетное HD">Остросюжетное HD</channel>
+  <channel site="epg.iptvx.one" site_id="otr" lang="ru" xmltv_id="otr">ОТР</channel>
+  <channel site="epg.iptvx.one" site_id="otv-eburg" lang="ru" xmltv_id="RS-TV-otv-eburg@epg">ОТВ Екатеринбург</channel>
+  <channel site="epg.iptvx.one" site_id="oxotnik-i-rybolov-hd" lang="ru" xmltv_id="RS-TV-oxotnik-i-rybolov-hd@epg">Охотник и рыболов HD</channel>
+  <channel site="epg.iptvx.one" site_id="paramount-comedy" lang="ru" xmltv_id="RS-TV-paramount-comedy@epg">Comedy Central</channel>
+  <channel site="epg.iptvx.one" site_id="perec-int" lang="ru" xmltv_id="RS-TV-perec-int@epg">Перец Int</channel>
+  <channel site="epg.iptvx.one" site_id="pervy" lang="ru" xmltv_id="ChannelOne.ru@SD">Первый канал</channel>
+  <channel site="epg.iptvx.one" site_id="pervy-kanal-eu" lang="ru" xmltv_id="pervy-kanal-eu">Первый канал Европа</channel>
+  <channel site="epg.iptvx.one" site_id="pervy-pl9" lang="ru" xmltv_id="pervy-pl9">Первый канал +9</channel>
+  <channel site="epg.iptvx.one" site_id="piatnica" lang="ru" xmltv_id="Friday.ru@SD">Пятница!</channel>
+  <channel site="epg.iptvx.one" site_id="piatnica-pl7" lang="ru" xmltv_id="piatnica-pl7">Пятница! (+7)</channel>
+  <channel site="epg.iptvx.one" site_id="pobeda" lang="ru" xmltv_id="Pobeda.ru@SD">Победа</channel>
+  <channel site="epg.iptvx.one" site_id="premialnoe-hd" lang="ru" xmltv_id="Премиальное HD">Премиальное HD</channel>
+  <channel site="epg.iptvx.one" site_id="prnk-tv" lang="ru" xmltv_id="RS-TV-prnk-tv@epg">ПРНК</channel>
+  <channel site="epg.iptvx.one" site_id="prodvizhenie" lang="ru" xmltv_id="Prodvizhenie.ru@SD">Продвижение</channel>
+  <channel site="epg.iptvx.one" site_id="prosveschenie" lang="ru" xmltv_id="Prosveshchenie.ru@SD">Просвещение</channel>
+  <channel site="epg.iptvx.one" site_id="rentv" lang="ru" xmltv_id="RENTV.ru@SD">Рен ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="rodnoe-kino" lang="ru" xmltv_id="RodnoeKino.ru@SD">Родное кино</channel>
+  <channel site="epg.iptvx.one" site_id="romantichnoe-hd" lang="ru" xmltv_id="Романтичное HD">Романтичное HD</channel>
+  <channel site="epg.iptvx.one" site_id="rossia-24" lang="ru" xmltv_id="RS-TV-rossia-24@epg">Россия 24</channel>
+  <channel site="epg.iptvx.one" site_id="rossia1" lang="ru" xmltv_id="rossia1">Россия 1</channel>
+  <channel site="epg.iptvx.one" site_id="rossia1-pl9" lang="ru" xmltv_id="rossia1-pl9">Россия 1 (+9)</channel>
+  <channel site="epg.iptvx.one" site_id="rtvi" lang="ru" xmltv_id="RTVi.ru@SD">RTVi</channel>
+  <channel site="epg.iptvx.one" site_id="russky-bestseller" lang="ru" xmltv_id="RusskiyBestseller.ru@SD">Русский бестселлер</channel>
+  <channel site="epg.iptvx.one" site_id="russky-detektiv" lang="ru" xmltv_id="RusskiyDetektiv.ru@SD">Русский детектив</channel>
+  <channel site="epg.iptvx.one" site_id="russky-ekstrim" lang="ru" xmltv_id="RussianExtreme.ru@SD">Русский экстрим</channel>
+  <channel site="epg.iptvx.one" site_id="russky-illuzion" lang="ru" xmltv_id="RusskiyIllusion.ru@SD">Русский иллюзион</channel>
+  <channel site="epg.iptvx.one" site_id="russky-roman" lang="ru" xmltv_id="Russkiyroman.ru@SD">Русский роман</channel>
+  <channel site="epg.iptvx.one" site_id="ryzhy" lang="ru" xmltv_id="Ryzhiy.ru@SD">Рыжий</channel>
+  <channel site="epg.iptvx.one" site_id="shokiruyushchee-hd" lang="ru" xmltv_id="Шокирующее HD">Шокирующее HD</channel>
+  <channel site="epg.iptvx.one" site_id="shot-tv" lang="ru" xmltv_id="ShotTV.ru@SD">Shot TV</channel>
+  <channel site="epg.iptvx.one" site_id="solnce" lang="ru" xmltv_id="Sonce.ua@SD">Солнце</channel>
+  <channel site="epg.iptvx.one" site_id="solovjinypomiot" lang="ru" xmltv_id="RS-TV-solovjinypomiot@epg">Соловьев.Live</channel>
+  <channel site="epg.iptvx.one" site_id="sony-scifi" lang="ru" xmltv_id="scifi.ru@SD">.sci-fi</channel>
+  <channel site="epg.iptvx.one" site_id="sony-turbo" lang="ru" xmltv_id="black.ru@SD">.black</channel>
+  <channel site="epg.iptvx.one" site_id="sony-tv" lang="ru" xmltv_id="red.ru@SD">.red</channel>
+  <channel site="epg.iptvx.one" site_id="sov-kinklass-hd" lang="ru" xmltv_id="Советская киноклассика HD">Советская киноклассика HD</channel>
+  <channel site="epg.iptvx.one" site_id="sovmultf" lang="ru" xmltv_id="Sovetskiemultfilmi.ru@SD">Советские мультфильмы</channel>
+  <channel site="epg.iptvx.one" site_id="strashnoe-hd" lang="ru" xmltv_id="StrashnoeHD.ru@SD">Страшное HD</channel>
+  <channel site="epg.iptvx.one" site_id="sts" lang="ru" xmltv_id="STS.ru@SD">СТС</channel>
+  <channel site="epg.iptvx.one" site_id="sts-love" lang="ru" xmltv_id="STSLove.ru@SD">СТС Love</channel>
+  <channel site="epg.iptvx.one" site_id="stv-by" lang="ru" xmltv_id="RS-TV-stv-by@epg">СТВ Беларусь</channel>
+  <channel site="epg.iptvx.one" site_id="super" lang="ru" xmltv_id="Subbota.ru@SD">Суббота!</channel>
+  <channel site="epg.iptvx.one" site_id="tamyr" lang="ru" xmltv_id="Tamyr.ru@SD">Тамыр</channel>
+  <channel site="epg.iptvx.one" site_id="the-explorers" lang="ru" xmltv_id="RS-TV-the-explorers@epg">The Explorers</channel>
+  <channel site="epg.iptvx.one" site_id="tiji" lang="ru" xmltv_id="TiJi.ru@SD">TiJi</channel>
+  <channel site="epg.iptvx.one" site_id="tnt" lang="ru" xmltv_id="TNT.ru@SD">ТНТ</channel>
+  <channel site="epg.iptvx.one" site_id="tro" lang="ru" xmltv_id="BelRos.ru@SD">БелРос</channel>
+  <channel site="epg.iptvx.one" site_id="tv3-ru" lang="ru" xmltv_id="tv3-ru">ТВ3</channel>
+  <channel site="epg.iptvx.one" site_id="tvcentr-pl7" lang="ru" xmltv_id="tvcentr-pl7">ТВ Центр +7</channel>
+  <channel site="epg.iptvx.one" site_id="tvxxi" lang="ru" xmltv_id="TVXXI.lv@SD">TV XXI</channel>
+  <channel site="epg.iptvx.one" site_id="uspex" lang="ru" xmltv_id="Uspeh.ru@SD">Успех</channel>
+  <channel site="epg.iptvx.one" site_id="v-mire-zhivotnyx-hd" lang="ru" xmltv_id="v-mire-zhivotnyx-hd">В мире животных HD</channel>
+  <channel site="epg.iptvx.one" site_id="vitebsk" lang="ru" xmltv_id="Vitebsk.by@SD">Витебск</channel>
+  <channel site="epg.iptvx.one" site_id="vmeste-rf" lang="ru" xmltv_id="VmesteRF.ru@SD">Вместе-РФ</channel>
+  <channel site="epg.iptvx.one" site_id="voleybol" lang="ru" xmltv_id="voleybol">Волейбол</channel>
+  <channel site="epg.iptvx.one" site_id="yu" lang="ru" xmltv_id="U.ru@SD">Ю</channel>
+  <channel site="epg.iptvx.one" site_id="zagorodnaya-zhizn" lang="ru" xmltv_id="ZagorodnayaZhizn.ru@SD">Загородная жизнь</channel>
+  <channel site="epg.iptvx.one" site_id="zdorovoe-tv" lang="ru" xmltv_id="ZdorovoeTV.ru@SD">Здоровое ТВ</channel>
+  <channel site="epg.iptvx.one" site_id="zee-tv" lang="ru" xmltv_id="India.ru@SD">Индия</channel>
+  <channel site="epg.iptvx.one" site_id="zhara" lang="ru" xmltv_id="Zhara.ru@SD">Жара</channel>
+  <channel site="epg.iptvx.one" site_id="zhivaya-planeta" lang="ru" xmltv_id="ZhivayaPlaneta.ru@SD">Живая планета</channel>
+  <channel site="epg.iptvx.one" site_id="zhivi-aktivno" lang="ru" xmltv_id="RS-TV-zhivi-aktivno@epg">Живи активно</channel>
+  <channel site="epg.iptvx.one" site_id="zvezda" lang="ru" xmltv_id="Zvezda.ru@SD">Звезда</channel>
+</channels>
