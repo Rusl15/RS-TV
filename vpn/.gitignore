@@ -1,0 +1,6 @@
+# WireGuard credentials and profiles
+*.conf
+*.key
+*.pem
+secrets/
+.env
